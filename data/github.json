@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T14:05+05:30",
+  "fetched_at": "2026-12-08T07:48+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -18,7 +18,7 @@
       "forks": 0,
       "issues": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-11-19T23:24:27Z",
+      "pushed_at": "2026-12-07T23:58:31Z",
       "created_at": "2026-09-01T19:13:13Z",
       "commits": 84,
       "latest": {
@@ -36,8 +36,8 @@
         0,
         0,
         0,
-        14,
-        27,
+        15,
+        26,
         0,
         0
       ],
@@ -103,24 +103,24 @@
   },
   "languages": [
     [
+      "JavaScript",
+      5184162
+    ],
+    [
       "TypeScript",
       4124741
     ],
     [
-      "JavaScript",
-      3264826
-    ],
-    [
       "Python",
-      2226348
+      2238944
     ],
     [
       "HTML",
-      1836846
+      1875817
     ],
     [
       "CSS",
-      895194
+      915346
     ],
     [
       "Solidity",
@@ -157,6 +157,32 @@
   ],
   "recent": [
     {
+      "name": "limen",
+      "full": "sujal128005/limen",
+      "url": "https://github.com/sujal128005/limen",
+      "commits": 84,
+      "latest": {
+        "sha": "5bcb115",
+        "message": "New home hero: copy beside the product, purchase titles refresh",
+        "date": "2026-11-19T23:24:25Z",
+        "url": "https://github.com/sujal128005/limen/commit/5bcb115a565b99b6096d749d21f572ae15571afc"
+      },
+      "pushed_at": "2026-12-07T23:58:31Z"
+    },
+    {
+      "name": "sujalnegi.github.io",
+      "full": "sujal128005/sujalnegi.github.io",
+      "url": "https://github.com/sujal128005/sujalnegi.github.io",
+      "commits": 49,
+      "latest": {
+        "sha": "003460e",
+        "message": "Books: highlighter, pen and eraser, download question, real page turning",
+        "date": "2026-12-07T11:01:32Z",
+        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc"
+      },
+      "pushed_at": "2026-12-07T11:01:38Z"
+    },
+    {
       "name": "codeseed",
       "full": "sujal128005/codeseed",
       "url": "https://github.com/sujal128005/codeseed",
@@ -181,32 +207,6 @@
         "url": "https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781"
       },
       "pushed_at": "2026-11-26T14:56:31Z"
-    },
-    {
-      "name": "limen",
-      "full": "sujal128005/limen",
-      "url": "https://github.com/sujal128005/limen",
-      "commits": 84,
-      "latest": {
-        "sha": "5bcb115",
-        "message": "New home hero: copy beside the product, purchase titles refresh",
-        "date": "2026-11-19T23:24:25Z",
-        "url": "https://github.com/sujal128005/limen/commit/5bcb115a565b99b6096d749d21f572ae15571afc"
-      },
-      "pushed_at": "2026-11-19T23:24:27Z"
-    },
-    {
-      "name": "sujalnegi.github.io",
-      "full": "sujal128005/sujalnegi.github.io",
-      "url": "https://github.com/sujal128005/sujalnegi.github.io",
-      "commits": 47,
-      "latest": {
-        "sha": "f074c4e",
-        "message": "Mechanical résumé: move Limen second and explain its supply-chain work",
-        "date": "2026-11-18T14:27:01Z",
-        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/f074c4e48e9e27fad35180c21d29719417c75ec7"
-      },
-      "pushed_at": "2026-11-18T14:27:03Z"
     },
     {
       "name": "FlexDrop",
@@ -237,6 +237,16 @@
   ],
   "bench": [
     {
+      "name": "sujalnegi.github.io",
+      "url": "https://github.com/sujal128005/sujalnegi.github.io",
+      "description": "Portfolio",
+      "language": "JavaScript",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-07T11:01:38Z",
+      "archived": false
+    },
+    {
       "name": "codeseed",
       "url": "https://github.com/sujal128005/codeseed",
       "description": "",
@@ -254,16 +264,6 @@
       "stars": 0,
       "homepage": "",
       "pushed_at": "2026-11-26T14:56:31Z",
-      "archived": false
-    },
-    {
-      "name": "sujalnegi.github.io",
-      "url": "https://github.com/sujal128005/sujalnegi.github.io",
-      "description": "Portfolio",
-      "language": "JavaScript",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-18T14:27:03Z",
       "archived": false
     },
     {
@@ -318,13 +318,13 @@
     }
   ],
   "calendar": {
-    "total": 426,
-    "commits": 396,
+    "total": 428,
+    "commits": 398,
     "prs": 7,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 0,
+    "streak": 1,
     "longest": 8,
     "days": [
       [
@@ -1789,6 +1789,10 @@
       ],
       [
         "2026-12-07",
+        2
+      ],
+      [
+        "2026-12-08",
         0
       ]
     ]
