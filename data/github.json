@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12T15:15+05:30",
+  "fetched_at": "2026-12-13T10:10+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -18,7 +18,7 @@
       "forks": 0,
       "issues": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-07T23:58:31Z",
+      "pushed_at": "2026-12-12T22:34:22Z",
       "created_at": "2026-09-01T19:13:13Z",
       "commits": 84,
       "latest": {
@@ -28,9 +28,9 @@
         "url": "https://github.com/sujal128005/limen/commit/5bcb115a565b99b6096d749d21f572ae15571afc"
       },
       "weekly": [
+        1,
+        15,
         0,
-        6,
-        10,
         0,
         0,
         0,
@@ -157,6 +157,19 @@
   ],
   "recent": [
     {
+      "name": "limen",
+      "full": "sujal128005/limen",
+      "url": "https://github.com/sujal128005/limen",
+      "commits": 84,
+      "latest": {
+        "sha": "5bcb115",
+        "message": "New home hero: copy beside the product, purchase titles refresh",
+        "date": "2026-11-19T23:24:25Z",
+        "url": "https://github.com/sujal128005/limen/commit/5bcb115a565b99b6096d749d21f572ae15571afc"
+      },
+      "pushed_at": "2026-12-12T22:34:22Z"
+    },
+    {
       "name": "codeseed",
       "full": "sujal128005/codeseed",
       "url": "https://github.com/sujal128005/codeseed",
@@ -168,19 +181,6 @@
         "url": "https://github.com/sujal128005/codeseed/commit/408236073b7b7201f9cf8fe3899aee7581d7aa78"
       },
       "pushed_at": "2026-12-09T12:43:02Z"
-    },
-    {
-      "name": "limen",
-      "full": "sujal128005/limen",
-      "url": "https://github.com/sujal128005/limen",
-      "commits": 84,
-      "latest": {
-        "sha": "5bcb115",
-        "message": "New home hero: copy beside the product, purchase titles refresh",
-        "date": "2026-11-19T23:24:25Z",
-        "url": "https://github.com/sujal128005/limen/commit/5bcb115a565b99b6096d749d21f572ae15571afc"
-      },
-      "pushed_at": "2026-12-07T23:58:31Z"
     },
     {
       "name": "sujalnegi.github.io",
@@ -327,34 +327,6 @@
     "streak": 0,
     "longest": 8,
     "days": [
-      [
-        "2025-12-07",
-        0
-      ],
-      [
-        "2025-12-08",
-        0
-      ],
-      [
-        "2025-12-09",
-        0
-      ],
-      [
-        "2025-12-10",
-        0
-      ],
-      [
-        "2025-12-11",
-        0
-      ],
-      [
-        "2025-12-12",
-        0
-      ],
-      [
-        "2025-12-13",
-        0
-      ],
       [
         "2025-12-14",
         0
@@ -1809,6 +1781,10 @@
       ],
       [
         "2026-12-12",
+        0
+      ],
+      [
+        "2026-12-13",
         0
       ]
     ]
