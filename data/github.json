@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14T03:26+05:30",
+  "fetched_at": "2026-12-14T20:01+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -39,10 +39,10 @@
         27,
         0,
         0,
-        8
+        79
       ],
       "languages": {
-        "JavaScript": 3362660,
+        "JavaScript": 3371108,
         "CSS": 449022,
         "Python": 380349,
         "PLpgSQL": 160862,
@@ -105,7 +105,7 @@
   "languages": [
     [
       "JavaScript",
-      6136968
+      6145416
     ],
     [
       "TypeScript",
@@ -161,6 +161,19 @@
     ]
   ],
   "recent": [
+    {
+      "name": "paypal-attribute",
+      "full": "sujal128005/paypal-attribute",
+      "url": "https://github.com/sujal128005/paypal-attribute",
+      "commits": 8,
+      "latest": {
+        "sha": "9642585",
+        "message": "Render AI answer formatting in the sale trace",
+        "date": "2026-11-10T17:41:32Z",
+        "url": "https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb"
+      },
+      "pushed_at": "2026-12-14T00:14:08Z"
+    },
     {
       "name": "limen",
       "full": "sujal128005/limen",
@@ -225,22 +238,19 @@
         "url": "https://github.com/sujal128005/FlexDrop/commit/e62cb10716a3a6ee37f6faceeb1bee938f6a5951"
       },
       "pushed_at": "2026-11-15T09:18:44Z"
-    },
-    {
-      "name": "bouncerkya",
-      "full": "sujal128005/bouncerkya",
-      "url": "https://github.com/sujal128005/bouncerkya",
-      "commits": 12,
-      "latest": {
-        "sha": "783b9bb",
-        "message": "Add MIT License",
-        "date": "2026-11-15T09:16:31Z",
-        "url": "https://github.com/sujal128005/bouncerkya/commit/783b9bb8224a4ff44a92c17a31e5b02487eee8ac"
-      },
-      "pushed_at": "2026-11-15T09:18:43Z"
     }
   ],
   "bench": [
+    {
+      "name": "paypal-attribute",
+      "url": "https://github.com/sujal128005/paypal-attribute",
+      "description": "PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform.",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": "https://paypal-attribute.onrender.com/",
+      "pushed_at": "2026-12-14T00:14:08Z",
+      "archived": false
+    },
     {
       "name": "codeseed",
       "url": "https://github.com/sujal128005/codeseed",
@@ -310,26 +320,16 @@
       "homepage": "",
       "pushed_at": "2026-11-15T09:18:39Z",
       "archived": false
-    },
-    {
-      "name": "Project-Udaan",
-      "url": "https://github.com/sujal128005/Project-Udaan",
-      "description": "",
-      "language": "HTML",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-15T09:18:35Z",
-      "archived": false
     }
   ],
   "calendar": {
-    "total": 498,
-    "commits": 467,
-    "prs": 8,
+    "total": 511,
+    "commits": 477,
+    "prs": 11,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 1,
+    "streak": 2,
     "longest": 8,
     "days": [
       [
@@ -1791,6 +1791,10 @@
       [
         "2026-12-13",
         66
+      ],
+      [
+        "2026-12-14",
+        13
       ]
     ]
   }
