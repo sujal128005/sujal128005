@@ -31,7 +31,7 @@
 <br/>
 
 <p align="center">
-<a href="https://limen-peqe.onrender.com"><img src="./assets/generated/project-limen.svg?v=a2e826e1" alt="Limen: Agentic procurement marketplace for industrial tenders. Live, Aug 2026 to present." width="100%"/></a>
+<a href="https://limen-peqe.onrender.com"><img src="./assets/generated/project-limen.svg?v=6f2be3d3" alt="Limen: Agentic procurement marketplace for industrial tenders. Live, Aug 2026 to present." width="100%"/></a>
 <br/>
 <a href="https://limen-peqe.onrender.com"><img src="./assets/generated/btn-limen-open-live-app.svg?v=a3186f05" alt="Open live app" height="44"/></a>
 <a href="https://github.com/sujal128005/limen"><img src="./assets/generated/btn-limen-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=6497c96d" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=9f4467f2" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,17 +90,17 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**limen**](https://github.com/sujal128005/limen) | [`1fe47bc`](https://github.com/sujal128005/limen/commit/1fe47bc3e98c32b3f91d16c7975e2630b294b23d) Merge pull request #7 from sujal128005/launch | 1 d ago |
+| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 3 h ago |
+| [**limen**](https://github.com/sujal128005/limen) | [`1fe47bc`](https://github.com/sujal128005/limen/commit/1fe47bc3e98c32b3f91d16c7975e2630b294b23d) Merge pull request #7 from sujal128005/launch | 2 d ago |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`4082360`](https://github.com/sujal128005/codeseed/commit/408236073b7b7201f9cf8fe3899aee7581d7aa78) Update feed | 6 d ago |
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`003460e`](https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc) Books: highlighter, pen and eraser, download question, real page turning | 8 d ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 19 d ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`003460e`](https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc) Books: highlighter, pen and eraser, download question, real page turning | 9 d ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 20 d ago |
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`e62cb10`](https://github.com/sujal128005/FlexDrop/commit/e62cb10716a3a6ee37f6faceeb1bee938f6a5951) Add MIT License | 1 mo ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
-| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) · [live](https://paypal-attribute.onrender.com/) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | — | HTML |
+| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) · [live](https://paypal-attribute.onrender.com/) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | Portfolio | JavaScript |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | Revealing 2027 | HTML |
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | — | Python |
@@ -124,7 +124,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=3a9fe702" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=6a29ccdd" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 16 Dec 2026, 14:12 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 17 Dec 2026, 02:44 IST · rebuilt by GitHub Actions</sub>
 
 </div>
