@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T11:38+05:30",
+  "fetched_at": "2026-12-17T18:58+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -18,14 +18,14 @@
       "forks": 0,
       "issues": 0,
       "language": "JavaScript",
-      "pushed_at": "2026-12-14T16:28:05Z",
+      "pushed_at": "2026-12-17T11:43:20Z",
       "created_at": "2026-09-01T19:13:13Z",
-      "commits": 173,
+      "commits": 175,
       "latest": {
-        "sha": "1fe47bc",
-        "message": "Merge pull request #7 from sujal128005/launch",
-        "date": "2026-12-14T16:28:05Z",
-        "url": "https://github.com/sujal128005/limen/commit/1fe47bc3e98c32b3f91d16c7975e2630b294b23d"
+        "sha": "41cf0f1",
+        "message": "Merge pull request #8 from sujal128005/fix/clerk-sms-csp",
+        "date": "2026-12-17T11:43:19Z",
+        "url": "https://github.com/sujal128005/limen/commit/41cf0f122d135698a67042dd799e95f62944a797"
       },
       "weekly": [
         1,
@@ -42,7 +42,7 @@
         85
       ],
       "languages": {
-        "JavaScript": 3393622,
+        "JavaScript": 3395750,
         "CSS": 449101,
         "Python": 380349,
         "PLpgSQL": 160862,
@@ -105,7 +105,7 @@
   "languages": [
     [
       "JavaScript",
-      6167930
+      6170058
     ],
     [
       "TypeScript",
@@ -162,6 +162,19 @@
   ],
   "recent": [
     {
+      "name": "limen",
+      "full": "sujal128005/limen",
+      "url": "https://github.com/sujal128005/limen",
+      "commits": 175,
+      "latest": {
+        "sha": "41cf0f1",
+        "message": "Merge pull request #8 from sujal128005/fix/clerk-sms-csp",
+        "date": "2026-12-17T11:43:19Z",
+        "url": "https://github.com/sujal128005/limen/commit/41cf0f122d135698a67042dd799e95f62944a797"
+      },
+      "pushed_at": "2026-12-17T11:43:20Z"
+    },
+    {
       "name": "codeseed",
       "full": "sujal128005/codeseed",
       "url": "https://github.com/sujal128005/codeseed",
@@ -173,19 +186,6 @@
         "url": "https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675"
       },
       "pushed_at": "2026-12-16T17:55:52Z"
-    },
-    {
-      "name": "limen",
-      "full": "sujal128005/limen",
-      "url": "https://github.com/sujal128005/limen",
-      "commits": 173,
-      "latest": {
-        "sha": "1fe47bc",
-        "message": "Merge pull request #7 from sujal128005/launch",
-        "date": "2026-12-14T16:28:05Z",
-        "url": "https://github.com/sujal128005/limen/commit/1fe47bc3e98c32b3f91d16c7975e2630b294b23d"
-      },
-      "pushed_at": "2026-12-14T16:28:05Z"
     },
     {
       "name": "paypal-attribute",
@@ -323,13 +323,13 @@
     }
   ],
   "calendar": {
-    "total": 523,
-    "commits": 487,
-    "prs": 13,
+    "total": 526,
+    "commits": 489,
+    "prs": 14,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 0,
+    "streak": 1,
     "longest": 8,
     "days": [
       [
@@ -1806,7 +1806,7 @@
       ],
       [
         "2026-12-17",
-        0
+        3
       ]
     ]
   }
