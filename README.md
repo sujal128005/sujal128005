@@ -31,7 +31,7 @@
 <br/>
 
 <p align="center">
-<a href="https://limen-peqe.onrender.com"><img src="./assets/generated/project-limen.svg?v=819e0ec4" alt="Limen: Agentic procurement marketplace for industrial tenders. Live, Aug 2026 to present." width="100%"/></a>
+<a href="https://limen-peqe.onrender.com"><img src="./assets/generated/project-limen.svg?v=2c1c72fd" alt="Limen: Agentic procurement marketplace for industrial tenders. Live, Aug 2026 to present." width="100%"/></a>
 <br/>
 <a href="https://limen-peqe.onrender.com"><img src="./assets/generated/btn-limen-open-live-app.svg?v=a3186f05" alt="Open live app" height="44"/></a>
 <a href="https://github.com/sujal128005/limen"><img src="./assets/generated/btn-limen-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=b3df9861" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=b5d9037f" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,11 +90,11 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**limen**](https://github.com/sujal128005/limen) | [`2d994fc`](https://github.com/sujal128005/limen/commit/2d994fcfed43ee826c1e4ca22b88d2daeac8c1d9) Merge pull request #12 from sujal128005/fix/chain-off | 7 h ago |
+| [**limen**](https://github.com/sujal128005/limen) | [`2d994fc`](https://github.com/sujal128005/limen/commit/2d994fcfed43ee826c1e4ca22b88d2daeac8c1d9) Merge pull request #12 from sujal128005/fix/chain-off | 15 h ago |
 | [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 1 d ago |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`003460e`](https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc) Books: highlighter, pen and eraser, download question, real page turning | 10 d ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`003460e`](https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc) Books: highlighter, pen and eraser, download question, real page turning | 11 d ago |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 21 d ago |
 
 | Also on the bench | What it is | Stack |
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 18 Dec 2026, 11:07 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 18 Dec 2026, 18:31 IST · rebuilt by GitHub Actions</sub>
 
 </div>
