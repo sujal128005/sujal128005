@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:07+05:30",
+  "fetched_at": "2026-12-21T03:15+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -68,19 +68,19 @@
     ],
     [
       "JavaScript",
-      2774308
+      2817550
     ],
     [
       "Python",
-      1883660
+      1925225
     ],
     [
       "HTML",
-      1871562
+      1872703
     ],
     [
       "CSS",
-      546398
+      556880
     ],
     [
       "Shell",
@@ -112,6 +112,19 @@
     ]
   ],
   "recent": [
+    {
+      "name": "FlexDrop",
+      "full": "sujal128005/FlexDrop",
+      "url": "https://github.com/sujal128005/FlexDrop",
+      "commits": 9,
+      "latest": {
+        "sha": "1e1d825",
+        "message": "Intro animation with sound controls, first-visit slow intro, street map, guided tour, Swiggy-style checkout, new logo",
+        "date": "2026-12-20T21:40:28Z",
+        "url": "https://github.com/sujal128005/FlexDrop/commit/1e1d825f72d12391d235449957eabb66b55e62ef"
+      },
+      "pushed_at": "2026-12-20T21:40:31Z"
+    },
     {
       "name": "myvault",
       "full": "sujal128005/myvault",
@@ -176,22 +189,19 @@
         "url": "https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781"
       },
       "pushed_at": "2026-11-26T14:56:31Z"
-    },
-    {
-      "name": "FlexDrop",
-      "full": "sujal128005/FlexDrop",
-      "url": "https://github.com/sujal128005/FlexDrop",
-      "commits": 5,
-      "latest": {
-        "sha": "e62cb10",
-        "message": "Add MIT License",
-        "date": "2026-11-15T09:16:31Z",
-        "url": "https://github.com/sujal128005/FlexDrop/commit/e62cb10716a3a6ee37f6faceeb1bee938f6a5951"
-      },
-      "pushed_at": "2026-11-15T09:18:44Z"
     }
   ],
   "bench": [
+    {
+      "name": "FlexDrop",
+      "url": "https://github.com/sujal128005/FlexDrop",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-20T21:40:31Z",
+      "archived": false
+    },
     {
       "name": "myvault",
       "url": "https://github.com/sujal128005/myvault",
@@ -240,16 +250,6 @@
       "stars": 0,
       "homepage": "",
       "pushed_at": "2026-11-26T14:56:31Z",
-      "archived": false
-    },
-    {
-      "name": "FlexDrop",
-      "url": "https://github.com/sujal128005/FlexDrop",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-15T09:18:44Z",
       "archived": false
     },
     {

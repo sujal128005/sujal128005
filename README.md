@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=bbb34c59" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=26b1fef4" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,21 +90,21 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`1e1d825`](https://github.com/sujal128005/FlexDrop/commit/1e1d825f72d12391d235449957eabb66b55e62ef) Intro animation with sound controls, first-visit slow intro, street map, guided tour, Swiggy-style checkout, new logo | 5 min ago |
 | [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 3 d ago |
+| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 4 d ago |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`003460e`](https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc) Books: highlighter, pen and eraser, download question, real page turning | 13 d ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 23 d ago |
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`e62cb10`](https://github.com/sujal128005/FlexDrop/commit/e62cb10716a3a6ee37f6faceeb1bee938f6a5951) Add MIT License | 1 mo ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 24 d ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | — | Python |
 | [**myvault**](https://github.com/sujal128005/myvault) | — | TypeScript |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | — | HTML |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) · [live](https://paypal-attribute.onrender.com/) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | Portfolio | JavaScript |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | Revealing 2027 | HTML |
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | — | Python |
 | [**bouncerkya**](https://github.com/sujal128005/bouncerkya) · [live](https://bouncerkya.onrender.com) | Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human. | TypeScript |
 | [**finance_backend**](https://github.com/sujal128005/finance_backend) | — | Python |
 
@@ -124,7 +124,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=075408a8" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=441db899" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 20 Dec 2026, 18:07 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 21 Dec 2026, 03:15 IST · rebuilt by GitHub Actions</sub>
 
 </div>
