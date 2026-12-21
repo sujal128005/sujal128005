@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=26b1fef4" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=4f4c9460" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,7 +90,7 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`1e1d825`](https://github.com/sujal128005/FlexDrop/commit/1e1d825f72d12391d235449957eabb66b55e62ef) Intro animation with sound controls, first-visit slow intro, street map, guided tour, Swiggy-style checkout, new logo | 5 min ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`91ab385`](https://github.com/sujal128005/FlexDrop/commit/91ab385735895c206027c74f87e523eb4c96f61d) Fix stale order quote, shorter intro, rewards only for shared trips, clearer results wording | 7 h ago |
 | [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 4 d ago |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 21 Dec 2026, 03:15 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 21 Dec 2026, 11:24 IST · rebuilt by GitHub Actions</sub>
 
 </div>
