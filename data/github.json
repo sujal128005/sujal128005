@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23T11:45+05:30",
+  "fetched_at": "2026-12-23T19:32+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -76,11 +76,11 @@
     ],
     [
       "HTML",
-      1873162
+      1874626
     ],
     [
       "CSS",
-      561457
+      562428
     ],
     [
       "Shell",
@@ -112,6 +112,19 @@
     ]
   ],
   "recent": [
+    {
+      "name": "sujalnegi.github.io",
+      "full": "sujal128005/sujalnegi.github.io",
+      "url": "https://github.com/sujal128005/sujalnegi.github.io",
+      "commits": 52,
+      "latest": {
+        "sha": "b676fd1",
+        "message": "Limen tag: logo colours",
+        "date": "2026-12-23T13:01:53Z",
+        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af"
+      },
+      "pushed_at": "2026-12-23T13:02:01Z"
+    },
     {
       "name": "FlexDrop",
       "full": "sujal128005/FlexDrop",
@@ -165,19 +178,6 @@
       "pushed_at": "2026-12-14T00:14:08Z"
     },
     {
-      "name": "sujalnegi.github.io",
-      "full": "sujal128005/sujalnegi.github.io",
-      "url": "https://github.com/sujal128005/sujalnegi.github.io",
-      "commits": 49,
-      "latest": {
-        "sha": "003460e",
-        "message": "Books: highlighter, pen and eraser, download question, real page turning",
-        "date": "2026-12-07T11:01:32Z",
-        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/003460e7c8fbbe3c810bd86ce1b1906cc307edbc"
-      },
-      "pushed_at": "2026-12-07T11:01:38Z"
-    },
-    {
       "name": "nexara9",
       "full": "sujal128005/nexara9",
       "url": "https://github.com/sujal128005/nexara9",
@@ -192,6 +192,16 @@
     }
   ],
   "bench": [
+    {
+      "name": "sujalnegi.github.io",
+      "url": "https://github.com/sujal128005/sujalnegi.github.io",
+      "description": "Portfolio",
+      "language": "JavaScript",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-23T13:02:01Z",
+      "archived": false
+    },
     {
       "name": "FlexDrop",
       "url": "https://github.com/sujal128005/FlexDrop",
@@ -233,16 +243,6 @@
       "archived": false
     },
     {
-      "name": "sujalnegi.github.io",
-      "url": "https://github.com/sujal128005/sujalnegi.github.io",
-      "description": "Portfolio",
-      "language": "JavaScript",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-12-07T11:01:38Z",
-      "archived": false
-    },
-    {
       "name": "nexara9",
       "url": "https://github.com/sujal128005/nexara9",
       "description": "Revealing 2027",
@@ -274,13 +274,13 @@
     }
   ],
   "calendar": {
-    "total": 311,
-    "commits": 283,
+    "total": 314,
+    "commits": 286,
     "prs": 6,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 0,
+    "streak": 1,
     "longest": 7,
     "days": [
       [
@@ -1753,7 +1753,7 @@
       ],
       [
         "2026-12-23",
-        0
+        3
       ]
     ]
   }
