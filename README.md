@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=6ce77cc1" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=3ad409e8" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,12 +90,12 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`b676fd1`](https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af) Limen tag: logo colours | 17 h ago |
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`6a4f3d0`](https://github.com/sujal128005/FlexDrop/commit/6a4f3d0f916f7c18b949d50b24ee9c305b34880d) Smoother intro animation, sound on by default with unlock on first click | 2 d ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`b676fd1`](https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af) Limen tag: logo colours | 1 d ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`6a4f3d0`](https://github.com/sujal128005/FlexDrop/commit/6a4f3d0f916f7c18b949d50b24ee9c305b34880d) Smoother intro animation, sound on by default with unlock on first click | 3 d ago |
 | [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 7 d ago |
+| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 8 d ago |
 | [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 27 d ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 28 d ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
@@ -124,7 +124,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=8da3860e" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=dcce4d06" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 24 Dec 2026, 11:53 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 25 Dec 2026, 00:26 IST · rebuilt by GitHub Actions</sub>
 
 </div>
