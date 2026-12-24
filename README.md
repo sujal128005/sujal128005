@@ -76,7 +76,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=655e8d98" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=6ce77cc1" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,7 +90,7 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`b676fd1`](https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af) Limen tag: logo colours | 10 h ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`b676fd1`](https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af) Limen tag: logo colours | 17 h ago |
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`6a4f3d0`](https://github.com/sujal128005/FlexDrop/commit/6a4f3d0f916f7c18b949d50b24ee9c305b34880d) Smoother intro animation, sound on by default with unlock on first click | 2 d ago |
 | [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 7 d ago |
@@ -134,6 +134,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 24 Dec 2026, 04:45 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 24 Dec 2026, 11:53 IST · rebuilt by GitHub Actions</sub>
 
 </div>
