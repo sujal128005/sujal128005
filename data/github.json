@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25T11:58+05:30",
+  "fetched_at": "2026-12-26T00:20+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -22,14 +22,14 @@
       "forks": 0,
       "issues": 0,
       "language": "TypeScript",
-      "pushed_at": "2026-08-08T07:17:30Z",
+      "pushed_at": "2026-12-25T06:30:58Z",
       "created_at": "2026-08-07T19:36:09Z",
-      "commits": 18,
+      "commits": 19,
       "latest": {
-        "sha": "7fb1c52",
-        "message": "Reorganize 'Built by' section in README.md",
-        "date": "2026-08-08T07:17:30Z",
-        "url": "https://github.com/sujal128005/khata/commit/7fb1c52944dbf584c21578b36207b66b719fddc1"
+        "sha": "9e1be47",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:30:55Z",
+        "url": "https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643"
       },
       "weekly": [
         0,
@@ -68,7 +68,7 @@
     ],
     [
       "JavaScript",
-      2829588
+      2829154
     ],
     [
       "Python",
@@ -76,7 +76,7 @@
     ],
     [
       "HTML",
-      1874626
+      1868015
     ],
     [
       "CSS",
@@ -113,85 +113,95 @@
   ],
   "recent": [
     {
+      "name": "nexara9",
+      "full": "sujal128005/nexara9",
+      "url": "https://github.com/sujal128005/nexara9",
+      "commits": 45,
+      "latest": {
+        "sha": "e3fb8fb",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:52:05Z",
+        "url": "https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79"
+      },
+      "pushed_at": "2026-12-25T06:52:09Z"
+    },
+    {
       "name": "sujalnegi.github.io",
       "full": "sujal128005/sujalnegi.github.io",
       "url": "https://github.com/sujal128005/sujalnegi.github.io",
-      "commits": 52,
+      "commits": 57,
       "latest": {
-        "sha": "b676fd1",
-        "message": "Limen tag: logo colours",
-        "date": "2026-12-23T13:01:53Z",
-        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af"
+        "sha": "4eb1b77",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:51:57Z",
+        "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005"
       },
-      "pushed_at": "2026-12-23T13:02:01Z"
+      "pushed_at": "2026-12-25T06:52:00Z"
     },
     {
       "name": "FlexDrop",
       "full": "sujal128005/FlexDrop",
       "url": "https://github.com/sujal128005/FlexDrop",
-      "commits": 11,
+      "commits": 12,
       "latest": {
-        "sha": "6a4f3d0",
-        "message": "Smoother intro animation, sound on by default with unlock on first click",
-        "date": "2026-12-21T11:01:50Z",
-        "url": "https://github.com/sujal128005/FlexDrop/commit/6a4f3d0f916f7c18b949d50b24ee9c305b34880d"
+        "sha": "8566df5",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:51:30Z",
+        "url": "https://github.com/sujal128005/FlexDrop/commit/8566df5df7a6a98f30c3c92f19098efd4a044254"
       },
-      "pushed_at": "2026-12-21T11:01:53Z"
+      "pushed_at": "2026-12-25T06:51:34Z"
     },
     {
-      "name": "myvault",
-      "full": "sujal128005/myvault",
-      "url": "https://github.com/sujal128005/myvault",
-      "commits": 2,
+      "name": "Qwen",
+      "full": "sujal128005/Qwen",
+      "url": "https://github.com/sujal128005/Qwen",
+      "commits": 18,
       "latest": {
-        "sha": "6c45d4e",
-        "message": "Fix: allow selecting .myvault backups on phones",
-        "date": "2026-10-31T21:37:53Z",
-        "url": "https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f"
+        "sha": "0eb2ef8",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:31:02Z",
+        "url": "https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf"
       },
-      "pushed_at": "2026-12-17T15:40:05Z"
+      "pushed_at": "2026-12-25T06:31:05Z"
     },
     {
-      "name": "codeseed",
-      "full": "sujal128005/codeseed",
-      "url": "https://github.com/sujal128005/codeseed",
-      "commits": 80,
+      "name": "khata",
+      "full": "sujal128005/khata",
+      "url": "https://github.com/sujal128005/khata",
+      "commits": 19,
       "latest": {
-        "sha": "9ec7a71",
-        "message": "Update feed",
-        "date": "2026-12-16T17:55:51Z",
-        "url": "https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675"
+        "sha": "9e1be47",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:30:55Z",
+        "url": "https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643"
       },
-      "pushed_at": "2026-12-16T17:55:52Z"
+      "pushed_at": "2026-12-25T06:30:58Z"
     },
     {
-      "name": "paypal-attribute",
-      "full": "sujal128005/paypal-attribute",
-      "url": "https://github.com/sujal128005/paypal-attribute",
-      "commits": 8,
+      "name": "bouncerkya",
+      "full": "sujal128005/bouncerkya",
+      "url": "https://github.com/sujal128005/bouncerkya",
+      "commits": 13,
       "latest": {
-        "sha": "9642585",
-        "message": "Render AI answer formatting in the sale trace",
-        "date": "2026-11-10T17:41:32Z",
-        "url": "https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb"
+        "sha": "91b5292",
+        "message": "Remove demo links that are offline",
+        "date": "2026-12-25T06:30:50Z",
+        "url": "https://github.com/sujal128005/bouncerkya/commit/91b5292c9c065088cca4f0d439fefbce6d59b09d"
       },
-      "pushed_at": "2026-12-14T00:14:08Z"
-    },
-    {
-      "name": "nexara9",
-      "full": "sujal128005/nexara9",
-      "url": "https://github.com/sujal128005/nexara9",
-      "commits": 43,
-      "latest": {
-        "sha": "0cef2d1",
-        "message": "Use the official Limen mark on the try-limen page",
-        "date": "2026-11-26T14:55:05Z",
-        "url": "https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781"
-      },
-      "pushed_at": "2026-11-26T14:56:31Z"
+      "pushed_at": "2026-12-25T06:30:54Z"
     }
   ],
   "bench": [
+    {
+      "name": "nexara9",
+      "url": "https://github.com/sujal128005/nexara9",
+      "description": "Revealing 2027",
+      "language": "HTML",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-25T06:52:09Z",
+      "archived": false
+    },
     {
       "name": "sujalnegi.github.io",
       "url": "https://github.com/sujal128005/sujalnegi.github.io",
@@ -199,7 +209,7 @@
       "language": "JavaScript",
       "stars": 0,
       "homepage": "",
-      "pushed_at": "2026-12-23T13:02:01Z",
+      "pushed_at": "2026-12-25T06:52:00Z",
       "archived": false
     },
     {
@@ -209,7 +219,37 @@
       "language": "Python",
       "stars": 0,
       "homepage": "",
-      "pushed_at": "2026-12-21T11:01:53Z",
+      "pushed_at": "2026-12-25T06:51:34Z",
+      "archived": false
+    },
+    {
+      "name": "Qwen",
+      "url": "https://github.com/sujal128005/Qwen",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-25T06:31:05Z",
+      "archived": false
+    },
+    {
+      "name": "bouncerkya",
+      "url": "https://github.com/sujal128005/bouncerkya",
+      "description": "Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human.",
+      "language": "TypeScript",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-25T06:30:54Z",
+      "archived": false
+    },
+    {
+      "name": "ArthaNetra",
+      "url": "https://github.com/sujal128005/ArthaNetra",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-25T06:30:49Z",
       "archived": false
     },
     {
@@ -231,56 +271,16 @@
       "homepage": "",
       "pushed_at": "2026-12-16T17:55:52Z",
       "archived": false
-    },
-    {
-      "name": "paypal-attribute",
-      "url": "https://github.com/sujal128005/paypal-attribute",
-      "description": "PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform.",
-      "language": "TypeScript",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-12-14T00:14:08Z",
-      "archived": false
-    },
-    {
-      "name": "nexara9",
-      "url": "https://github.com/sujal128005/nexara9",
-      "description": "Revealing 2027",
-      "language": "HTML",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-26T14:56:31Z",
-      "archived": false
-    },
-    {
-      "name": "bouncerkya",
-      "url": "https://github.com/sujal128005/bouncerkya",
-      "description": "Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human.",
-      "language": "TypeScript",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-15T09:18:43Z",
-      "archived": false
-    },
-    {
-      "name": "finance_backend",
-      "url": "https://github.com/sujal128005/finance_backend",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-11-15T09:18:41Z",
-      "archived": false
     }
   ],
   "calendar": {
-    "total": 314,
-    "commits": 286,
+    "total": 327,
+    "commits": 299,
     "prs": 6,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 0,
+    "streak": 1,
     "longest": 7,
     "days": [
       [
@@ -1761,7 +1761,7 @@
       ],
       [
         "2026-12-25",
-        0
+        13
       ]
     ]
   }

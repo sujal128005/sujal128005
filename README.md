@@ -40,7 +40,7 @@
 <br/>
 
 <p align="center">
-<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=936a4711" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
+<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=8efbd94a" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
 <br/>
 <a href="https://github.com/sujal128005/khata"><img src="./assets/generated/btn-khata-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
 </p>
@@ -75,7 +75,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=a2fa15f0" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=2c7106b5" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -89,23 +89,23 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`b676fd1`](https://github.com/sujal128005/sujalnegi.github.io/commit/b676fd18f51ba5f7959fd503deca695ea66eb6af) Limen tag: logo colours | 1 d ago |
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`6a4f3d0`](https://github.com/sujal128005/FlexDrop/commit/6a4f3d0f916f7c18b949d50b24ee9c305b34880d) Smoother intro animation, sound on by default with unlock on first click | 3 d ago |
-| [**myvault**](https://github.com/sujal128005/myvault) | [`6c45d4e`](https://github.com/sujal128005/myvault/commit/6c45d4e343f55721e1de9a82cba834490a58900f) Fix: allow selecting .myvault backups on phones | 1 mo ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`9ec7a71`](https://github.com/sujal128005/codeseed/commit/9ec7a717c95612555a41e31495b20a7a6778b675) Update feed | 8 d ago |
-| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | [`9642585`](https://github.com/sujal128005/paypal-attribute/commit/964258561c18bd1ea30d94de66024cd0856d7ccb) Render AI answer formatting in the sale trace | 1 mo ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`0cef2d1`](https://github.com/sujal128005/nexara9/commit/0cef2d16d7be4695643f203c5f29e6e91532d781) Use the official Limen mark on the try-limen page | 28 d ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 11 h ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 11 h ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`8566df5`](https://github.com/sujal128005/FlexDrop/commit/8566df5df7a6a98f30c3c92f19098efd4a044254) Remove demo links that are offline | 11 h ago |
+| [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 12 h ago |
+| [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 12 h ago |
+| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | [`91b5292`](https://github.com/sujal128005/bouncerkya/commit/91b5292c9c065088cca4f0d439fefbce6d59b09d) Remove demo links that are offline | 12 h ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
+| [**nexara9**](https://github.com/sujal128005/nexara9) | Revealing 2027 | HTML |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | Portfolio | JavaScript |
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | — | Python |
+| [**Qwen**](https://github.com/sujal128005/Qwen) | — | HTML |
+| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human. | TypeScript |
+| [**ArthaNetra**](https://github.com/sujal128005/ArthaNetra) | — | Python |
 | [**myvault**](https://github.com/sujal128005/myvault) | — | TypeScript |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | — | HTML |
-| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | Revealing 2027 | HTML |
-| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human. | TypeScript |
-| [**finance_backend**](https://github.com/sujal128005/finance_backend) | — | Python |
 
 <br/>
 
@@ -123,7 +123,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=dcce4d06" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=9b92557e" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -133,6 +133,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 25 Dec 2026, 11:58 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 26 Dec 2026, 00:20 IST · rebuilt by GitHub Actions</sub>
 
 </div>
