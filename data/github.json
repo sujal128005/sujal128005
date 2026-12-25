@@ -17,7 +17,7 @@
       "url": "https://github.com/sujal128005/khata",
       "private": false,
       "description": "Khata is a real-time co-pilot that fact-checks what an inside-sales rep says on a call against a versioned product spec. Deterministic TypeScript issues every verdict — the model only parses. Each call ends with an encrypted, hash-chained audit record requiring human approval before any CRM write.",
-      "homepage": "https://khata-avs8.onrender.com/login",
+      "homepage": "",
       "stars": 0,
       "forks": 0,
       "issues": 0,
@@ -238,7 +238,7 @@
       "description": "PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform.",
       "language": "TypeScript",
       "stars": 0,
-      "homepage": "https://paypal-attribute.onrender.com/",
+      "homepage": "",
       "pushed_at": "2026-12-14T00:14:08Z",
       "archived": false
     },
@@ -258,7 +258,7 @@
       "description": "Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human.",
       "language": "TypeScript",
       "stars": 0,
-      "homepage": "https://bouncerkya.onrender.com",
+      "homepage": "",
       "pushed_at": "2026-11-15T09:18:43Z",
       "archived": false
     },

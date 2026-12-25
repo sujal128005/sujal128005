@@ -40,9 +40,8 @@
 <br/>
 
 <p align="center">
-<a href="https://khata-avs8.onrender.com/login"><img src="./assets/generated/project-khata.svg?v=936a4711" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
+<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=936a4711" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
 <br/>
-<a href="https://khata-avs8.onrender.com/login"><img src="./assets/generated/btn-khata-open-live-app.svg?v=a3186f05" alt="Open live app" height="44"/></a>
 <a href="https://github.com/sujal128005/khata"><img src="./assets/generated/btn-khata-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
 </p>
 
@@ -103,9 +102,9 @@
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | — | Python |
 | [**myvault**](https://github.com/sujal128005/myvault) | — | TypeScript |
 | [**codeseed**](https://github.com/sujal128005/codeseed) | — | HTML |
-| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) · [live](https://paypal-attribute.onrender.com/) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
+| [**paypal-attribute**](https://github.com/sujal128005/paypal-attribute) | PayPal Attribute is an attribution and payout rail for agentic commerce, built on the PayPal developer platform. | TypeScript |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | Revealing 2027 | HTML |
-| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) · [live](https://bouncerkya.onrender.com) | Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human. | TypeScript |
+| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | Bouncer is a trust gateway for AI-driven checkout. It verifies whether an AI agent’s purchase matches the spending mandate authorized by the user. It detects tampering, expiry, replay attacks, budget violations, category drift, and suspicious changes before payment. Ambiguous requests are escalated to a human. | TypeScript |
 | [**finance_backend**](https://github.com/sujal128005/finance_backend) | — | Python |
 
 <br/>

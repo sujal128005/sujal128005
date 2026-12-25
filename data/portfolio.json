@@ -41,7 +41,7 @@
       {
         "anchor": "s-khata",
         "state": "idle",
-        "ping": "https://khata-avs8.onrender.com/login",
+        "ping": "",
         "name": "Khata",
         "desc": "Claim verification for sales calls",
         "status": "Live app"
@@ -142,11 +142,6 @@
       "dates": "Aug 2026",
       "flag": "",
       "links": [
-        {
-          "kind": "solid",
-          "href": "https://khata-avs8.onrender.com/login",
-          "label": "Open live app"
-        },
         {
           "kind": "line",
           "href": "https://github.com/sujal128005/khata",
