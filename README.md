@@ -75,7 +75,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=7a055f57" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=e01afaa1" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -89,7 +89,7 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`14837d0`](https://github.com/sujal128005/FlexDrop/commit/14837d0b4eb5025fc6b17e14e7925c7de26e593e) Add redirect page for the old flexdrop.onrender.com address | 4 h ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`14837d0`](https://github.com/sujal128005/FlexDrop/commit/14837d0b4eb5025fc6b17e14e7925c7de26e593e) Add redirect page for the old flexdrop.onrender.com address | 12 h ago |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 1 d ago |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 1 d ago |
 | [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 1 d ago |
@@ -123,7 +123,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=9b92557e" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=38ab654b" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -133,6 +133,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 26 Dec 2026, 18:57 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 27 Dec 2026, 03:34 IST · rebuilt by GitHub Actions</sub>
 
 </div>
