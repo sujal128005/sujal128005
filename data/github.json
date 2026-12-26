@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-26T11:44+05:30",
+  "fetched_at": "2026-12-26T18:57+05:30",
   "user": {
     "login": "sujal128005",
     "followers": 2,
@@ -72,11 +72,11 @@
     ],
     [
       "Python",
-      1926178
+      1926195
     ],
     [
       "HTML",
-      1868015
+      1868519
     ],
     [
       "CSS",
@@ -113,6 +113,19 @@
   ],
   "recent": [
     {
+      "name": "FlexDrop",
+      "full": "sujal128005/FlexDrop",
+      "url": "https://github.com/sujal128005/FlexDrop",
+      "commits": 15,
+      "latest": {
+        "sha": "14837d0",
+        "message": "Add redirect page for the old flexdrop.onrender.com address",
+        "date": "2026-12-26T09:17:50Z",
+        "url": "https://github.com/sujal128005/FlexDrop/commit/14837d0b4eb5025fc6b17e14e7925c7de26e593e"
+      },
+      "pushed_at": "2026-12-26T09:18:13Z"
+    },
+    {
       "name": "nexara9",
       "full": "sujal128005/nexara9",
       "url": "https://github.com/sujal128005/nexara9",
@@ -137,19 +150,6 @@
         "url": "https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005"
       },
       "pushed_at": "2026-12-25T06:52:00Z"
-    },
-    {
-      "name": "FlexDrop",
-      "full": "sujal128005/FlexDrop",
-      "url": "https://github.com/sujal128005/FlexDrop",
-      "commits": 12,
-      "latest": {
-        "sha": "8566df5",
-        "message": "Remove demo links that are offline",
-        "date": "2026-12-25T06:51:30Z",
-        "url": "https://github.com/sujal128005/FlexDrop/commit/8566df5df7a6a98f30c3c92f19098efd4a044254"
-      },
-      "pushed_at": "2026-12-25T06:51:34Z"
     },
     {
       "name": "Qwen",
@@ -193,6 +193,16 @@
   ],
   "bench": [
     {
+      "name": "FlexDrop",
+      "url": "https://github.com/sujal128005/FlexDrop",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "homepage": "",
+      "pushed_at": "2026-12-26T09:18:13Z",
+      "archived": false
+    },
+    {
       "name": "nexara9",
       "url": "https://github.com/sujal128005/nexara9",
       "description": "Revealing 2027",
@@ -210,16 +220,6 @@
       "stars": 0,
       "homepage": "",
       "pushed_at": "2026-12-25T06:52:00Z",
-      "archived": false
-    },
-    {
-      "name": "FlexDrop",
-      "url": "https://github.com/sujal128005/FlexDrop",
-      "description": "",
-      "language": "Python",
-      "stars": 0,
-      "homepage": "",
-      "pushed_at": "2026-12-25T06:51:34Z",
       "archived": false
     },
     {
@@ -274,13 +274,13 @@
     }
   ],
   "calendar": {
-    "total": 327,
-    "commits": 299,
+    "total": 330,
+    "commits": 302,
     "prs": 6,
     "issues": 0,
     "reviews": 0,
     "private": 0,
-    "streak": 1,
+    "streak": 2,
     "longest": 7,
     "days": [
       [
@@ -1765,7 +1765,7 @@
       ],
       [
         "2026-12-26",
-        0
+        3
       ]
     ]
   }
