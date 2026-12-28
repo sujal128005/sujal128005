@@ -40,7 +40,7 @@
 <br/>
 
 <p align="center">
-<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=fa2d8a00" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
+<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=93ff40ae" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
 <br/>
 <a href="https://github.com/sujal128005/khata"><img src="./assets/generated/btn-khata-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
 </p>
@@ -75,7 +75,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=94bb96cd" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=7b9713c5" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -90,11 +90,11 @@
 | Repo | Latest commit | When |
 |:--|:--|--:|
 | [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`14837d0`](https://github.com/sujal128005/FlexDrop/commit/14837d0b4eb5025fc6b17e14e7925c7de26e593e) Add redirect page for the old flexdrop.onrender.com address | 1 d ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 2 d ago |
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 2 d ago |
-| [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 2 d ago |
-| [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 2 d ago |
-| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | [`91b5292`](https://github.com/sujal128005/bouncerkya/commit/91b5292c9c065088cca4f0d439fefbce6d59b09d) Remove demo links that are offline | 2 d ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 3 d ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 3 d ago |
+| [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 3 d ago |
+| [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 3 d ago |
+| [**bouncerkya**](https://github.com/sujal128005/bouncerkya) | [`91b5292`](https://github.com/sujal128005/bouncerkya/commit/91b5292c9c065088cca4f0d439fefbce6d59b09d) Remove demo links that are offline | 3 d ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
@@ -133,6 +133,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 28 Dec 2026, 03:57 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 28 Dec 2026, 12:27 IST · rebuilt by GitHub Actions</sub>
 
 </div>
