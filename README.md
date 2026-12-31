@@ -75,7 +75,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=3d4f2d94" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=f361073c" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -89,10 +89,10 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`73b0b69`](https://github.com/sujal128005/FlexDrop/commit/73b0b69b1f25479d32b6decc092386d155dfde81) Let the demo sleep when idle | 2 h ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`6172950`](https://github.com/sujal128005/codeseed/commit/61729505779459b4cfe499d04d95ed8557c34f5e) Update feed | 5 h ago |
-| [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 5 d ago |
-| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 5 d ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`73b0b69`](https://github.com/sujal128005/FlexDrop/commit/73b0b69b1f25479d32b6decc092386d155dfde81) Let the demo sleep when idle | 15 h ago |
+| [**codeseed**](https://github.com/sujal128005/codeseed) | [`6172950`](https://github.com/sujal128005/codeseed/commit/61729505779459b4cfe499d04d95ed8557c34f5e) Update feed | 18 h ago |
+| [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 6 d ago |
+| [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 6 d ago |
 | [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 6 d ago |
 | [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 6 d ago |
 
@@ -123,7 +123,7 @@
 
 <br/><br/>
 
-<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=be1d00e6" alt="Let&#x27;s build something." width="100%"/></a>
+<a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/contact.svg?v=092985f5" alt="Let&#x27;s build something." width="100%"/></a>
 
 <a href="mailto:offsujal128005@gmail.com"><img src="./assets/generated/btn-contact-offsujal128005-gmail-com.svg?v=8030e707" alt="offsujal128005@gmail.com" height="44"/></a>
 <a href="https://linkedin.com/in/sujalnegi128005"><img src="./assets/generated/btn-contact-linkedin.svg?v=c78f87ad" alt="LinkedIn" height="44"/></a>
@@ -133,6 +133,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 31 Dec 2026, 12:21 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 01 Jan 2027, 01:29 IST · rebuilt by GitHub Actions</sub>
 
 </div>
