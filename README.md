@@ -40,7 +40,7 @@
 <br/>
 
 <p align="center">
-<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=46f7dc4e" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
+<a href="https://github.com/sujal128005/khata"><img src="./assets/generated/project-khata.svg?v=05217a3d" alt="Khata: Real-time claim verification for live sales calls. Live, Aug 2026." width="100%"/></a>
 <br/>
 <a href="https://github.com/sujal128005/khata"><img src="./assets/generated/btn-khata-read-the-code.svg?v=6b3193ac" alt="Read the code" height="44"/></a>
 </p>
@@ -75,7 +75,7 @@
 
 <div align="center">
 
-<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=d0ef96e3" alt="Live GitHub telemetry" width="100%"/></a>
+<a href="https://github.com/sujal128005?tab=repositories"><img src="./assets/generated/telemetry.svg?v=87b85df6" alt="Live GitHub telemetry" width="100%"/></a>
 
 </div>
 
@@ -89,12 +89,12 @@
 
 | Repo | Latest commit | When |
 |:--|:--|--:|
-| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`73b0b69`](https://github.com/sujal128005/FlexDrop/commit/73b0b69b1f25479d32b6decc092386d155dfde81) Let the demo sleep when idle | 1 d ago |
-| [**codeseed**](https://github.com/sujal128005/codeseed) | [`6172950`](https://github.com/sujal128005/codeseed/commit/61729505779459b4cfe499d04d95ed8557c34f5e) Update feed | 1 d ago |
+| [**FlexDrop**](https://github.com/sujal128005/FlexDrop) | [`73b0b69`](https://github.com/sujal128005/FlexDrop/commit/73b0b69b1f25479d32b6decc092386d155dfde81) Let the demo sleep when idle | 2 d ago |
+| [**codeseed**](https://github.com/sujal128005/codeseed) | [`6172950`](https://github.com/sujal128005/codeseed/commit/61729505779459b4cfe499d04d95ed8557c34f5e) Update feed | 2 d ago |
 | [**nexara9**](https://github.com/sujal128005/nexara9) | [`e3fb8fb`](https://github.com/sujal128005/nexara9/commit/e3fb8fb36fad94e2aa43c22aecb1aea3781c1a79) Remove demo links that are offline | 7 d ago |
 | [**sujalnegi.github.io**](https://github.com/sujal128005/sujalnegi.github.io) | [`4eb1b77`](https://github.com/sujal128005/sujalnegi.github.io/commit/4eb1b7715de4b0b74f2f984b32a7586e181d1005) Remove demo links that are offline | 7 d ago |
-| [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 7 d ago |
-| [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 7 d ago |
+| [**Qwen**](https://github.com/sujal128005/Qwen) | [`0eb2ef8`](https://github.com/sujal128005/Qwen/commit/0eb2ef8675d0b1ec47149cde581d6bf372da61bf) Remove demo links that are offline | 8 d ago |
+| [**khata**](https://github.com/sujal128005/khata) | [`9e1be47`](https://github.com/sujal128005/khata/commit/9e1be47d6f1ffe4f9bd0fbadf728b6bb67d33643) Remove demo links that are offline | 8 d ago |
 
 | Also on the bench | What it is | Stack |
 |:--|:--|:--|
@@ -133,6 +133,6 @@
 
 <br/><br/>
 
-<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 02 Jan 2027, 01:34 IST · rebuilt by GitHub Actions</sub>
+<sub>Mirrors <a href="https://sujalnegi.tech">https://sujalnegi.tech</a> · auto-synced 02 Jan 2027, 12:17 IST · rebuilt by GitHub Actions</sub>
 
 </div>
